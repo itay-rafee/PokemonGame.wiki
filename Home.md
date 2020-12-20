@@ -93,4 +93,4 @@ Then the algorithm will temporarily accelerate the number of calls to the server
 * isPreviousPok: The method checks if the given Pokemon is the previous Pokemon that the agent tried to access. The previous Pokemon is stored inside HashMap by calling the setAsPreviousPok(CL_Pokemon p, CL_Agent a) method. Equality check is performed by a tiny distance between the previous Pokemon and the current Pokemon.
 
 ## Our average scores:  
-![](https://i.ibb.co/CbH22qS/scores.png)
+![](https://i.ibb.co/G5wLWSp/scores.png)
